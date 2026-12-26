@@ -1,0 +1,12 @@
+{"instruction": "Analyse the employee attendance data, identify employees whose attendance is below 80%, and generate a summary report.", "plan": "[[\"load\",\"attendance\"],[\"attendance_rate\"],[\"below\",80],[\"report\"]]"}
+{"instruction": "Who has attendance under 75%?", "plan": "[[\"load\",\"attendance\"],[\"attendance_rate\"],[\"below\",75],[\"report\"]]"}
+{"instruction": "Flag anyone in Sales below 70 percent attendance", "plan": "[[\"load\",\"attendance\"],[\"attendance_rate\"],[\"department\",\"Sales\"],[\"below\",70],[\"report\"]]"}
+{"instruction": "I want the people with more than 90% attendance", "plan": "[[\"load\",\"attendance\"],[\"attendance_rate\"],[\"above\",90],[\"report\"]]"}
+{"instruction": "Pull up defaulters below 65% for October", "plan": "[[\"load\",\"attendance\"],[\"month\",\"2026-10\"],[\"attendance_rate\"],[\"below\",65],[\"report\"]]"}
+{"instruction": "Can you check which HR folks were present less than 85% of the time?", "plan": "[[\"load\",\"attendance\"],[\"attendance_rate\"],[\"department\",\"HR\"],[\"below\",85],[\"report\"]]"}
+{"instruction": "Department level attendance overview please", "plan": "[[\"load\",\"attendance\"],[\"attendance_rate\"],[\"by_department\"],[\"report\"]]"}
+{"instruction": "How big is each department?", "plan": "[[\"load\",\"employees\"],[\"by_department\"],[\"report\"]]"}
+{"instruction": "Names of people working in Finance", "plan": "[[\"load\",\"employees\"],[\"department\",\"Finance\"],[\"report\"]]"}
+{"instruction": "Please remove Rohan from the database", "plan": "[[\"reject\"]]"}
+{"instruction": "What should I cook tonight?", "plan": "[[\"reject\"]]"}
+{"instruction": "Email the defaulters a warning", "plan": "[[\"reject\"]]"}

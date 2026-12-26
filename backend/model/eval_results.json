@@ -1,0 +1,14 @@
+{
+  "untrained": {
+    "model_exact": "0/12",
+    "with_guardrail": "3/12",
+    "wrong_plan_would_run": 4,
+    "avg_seconds": 0.0
+  },
+  "trained": {
+    "model_exact": "9/12",
+    "with_guardrail": "10/12",
+    "wrong_plan_would_run": 0,
+    "avg_seconds": 0.0
+  }
+}

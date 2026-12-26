@@ -1,0 +1,5 @@
+employee_id,type,from,to,status
+E002,Medical,2026-11-02,2026-11-06,Approved
+E008,Parental,2026-10-05,2026-10-16,Approved
+E014,Casual,2026-11-09,2026-11-10,Approved
+E020,Medical,2026-09-14,2026-09-18,Pending
